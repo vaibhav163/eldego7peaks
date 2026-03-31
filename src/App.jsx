@@ -1,4 +1,5 @@
 import { useState, useCallback } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 import GlobalStyles    from "./components/GlobalStyles";
 import Navbar          from "./components/Navbar";
@@ -36,6 +37,7 @@ export default function App() {
       {modalConfig !== null && (
         <EnquiryModal config={modalConfig} onClose={closeEnquiry} />
       )}
+      <Analytics />
     </>
   );
 }
